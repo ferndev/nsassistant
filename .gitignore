@@ -1,0 +1,12 @@
+.DS_Store
+.Python
+build/
+dist/
+
+.env
+.venv
+env/
+venv/
+ENV/
+
+/site
