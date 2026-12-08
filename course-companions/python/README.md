@@ -1,6 +1,6 @@
 # Python course examples
 
-Each file path shown in the app is relative to this folder. This folder is the root of the companion GitHub repository.
+Each file path shown in the app is relative to this folder. This folder is the root of the companion course samples.
 
 ## Basics of Python Programming
 
